@@ -7,3 +7,5 @@ Maintainer: Angad Singh
 Author: Angad Singh
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+SileoDepiction: https://raw.githubusercontent.com/itsangadd/twoui/main/depiction.json
+Icon: https://raw.githubusercontent.com/itsangadd/twoui/main/Main@1x.png

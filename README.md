@@ -2,7 +2,7 @@
 
 ![Banner](https://raw.githubusercontent.com/itsangadd/twoui/refs/heads/main/Banner%401x.png)
 
-**Lock Screen customization tweak for iOS 15 – 26.0.1 inspired by AIM Pro and Waktos 2**
+**Lock Screen customization tweak for iOS 15 – 17.7.2 (with iOS 18.0 - 26.0.1 support in beta) inspired by AIM Pro and Waktos 2**
 
 TwoUI replaces the stock iOS Lock Screen UI with a customizable lock screen UI.
 ---

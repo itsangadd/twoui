@@ -1,0 +1,9 @@
+Package: com.angadsingh.twoui
+Name: TwoUI
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: An awesome MobileSubstrate tweak!
+Maintainer: Angad Singh
+Author: Angad Singh
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)

@@ -1,0 +1,83 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://raw.githubusercontent.com/itsangadd/twoui/main/Banner@1x.png",
+  "tintColor": "#3B5BDB",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "useMargins": true,
+          "title": "TwoUI — Your lock screen, your way"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "A Lock Screen tweak with a live on-screen customizer for **iOS 15 – 26.0.1**, inspired by AIM Pro and Waktos 2. Replaces the stock iOS Lock Screen UI with a customizable clock and date experience.\n\n### Features\n- **Live Lock Screen Customizer:** Double-tap directly on the clock on your Lock Screen to open the floating customization sheet.\n- **5 Clock Modes:**\n  - **Stacked:** Classic hours over minutes.\n  - **1-Line:** Compact side-by-side `HH:mm` layout.\n  - **Analog:** Circular `12 / 3 / 6 / 9` analog clock.\n  - **Glass:** Translucent tinted numerals.\n  - **3D Shadow:** Crisp small shadows behind numbers.\n- **10 Built-in Fonts:** Heavy, Condensed, Rounded, Serif, Mono, Didot, Futura, Bubbly, Brush, and UltraThin.\n- **Independent Styling:** Customize colors (preset swatches, HSB sliders, or custom `#HEX` codes), fonts, sizes (up to `320pt`), vertical line spacing, and X/Y positions.\n- **Time Formats & Reset:** Toggle 12-hour/24-hour formats, show/hide the date label, or reset all preferences cleanly.\n\n### How to Use\n1. Wake your device to the Lock Screen.\n2. **Double-tap directly on the TwoUI clock** to open the bottom customizer sheet.\n3. Configure your layout and tap **Done** to save (or **Reset** to restore defaults and respring)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "Angad Singh"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15.0 – 26.0.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architecture",
+          "text": "Rootless (Dopamine, palera1n)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Links"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code (GitHub)",
+          "action": "https://github.com/itsangadd/twoui"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Developer Website",
+          "action": "https://itsangad.com"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.0.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- Initial release of TwoUI."
+        }
+      ]
+    }
+  ]
+}

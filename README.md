@@ -24,7 +24,7 @@ TwoUI replaces the stock iOS Lock Screen UI with a customizable lock screen UI.
 
 ## 📱 Compatibility
 
-* **iOS Versions:** iOS 15.0 – iOS 26.0.1 (Personally tested on iPhone XR on iOS 16.4)
+* **iOS Versions:** iOS 15.0 – iOS 17.7.2 (Personally tested on iPhone XR on iOS 16.4 with iOS 18.0 - iOS 26.0.1 in beta)
 * **Jailbreaks:** Rootless (Dopamine, palera1n rootless).
 
 ---

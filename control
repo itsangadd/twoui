@@ -1,6 +1,6 @@
 Package: com.angadsingh.twoui
 Name: TwoUI
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Description: Lock screen clock for iOS 15.0 - 26.0.1 inspired by AIM and Waktos 2.
 Maintainer: Angad Singh

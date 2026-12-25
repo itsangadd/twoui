@@ -244,7 +244,7 @@
 - (UIView *)makePosTab:(CGRect)f {
     UIView *v = [[UIView alloc] initWithFrame:f];
     NSUserDefaults *d = [[NSUserDefaults alloc] initWithSuiteName:kPrefsSuite];
-    [self addSliderTo:v y:10 title:@"Clock Vertical (Y)" min:-20 max:340 val:([d objectForKey:@"offsetY"] ? [d floatForKey:@"offsetY"] : 70) sel:@selector(yChanged:)];
+    [self addSliderTo:v y:10 title:@"Clock Vertical (Y)" min:-20 max:650 val:([d objectForKey:@"offsetY"] ? [d floatForKey:@"offsetY"] : 70) sel:@selector(yChanged:)];
     [self addSliderTo:v y:75 title:@"Clock Horizontal (X)" min:-140 max:140 val:([d objectForKey:@"offsetX"] ? [d floatForKey:@"offsetX"] : 0) sel:@selector(xChanged:)];
     return v;
 }
@@ -253,7 +253,7 @@
     UIView *v = [[UIView alloc] initWithFrame:f];
     NSUserDefaults *d = [[NSUserDefaults alloc] initWithSuiteName:kPrefsSuite];
     [self addSliderTo:v y:0 title:@"Date Size" min:10 max:32 val:([d objectForKey:@"dateSize"] ? [d floatForKey:@"dateSize"] : 15) sel:@selector(dSzChanged:)];
-    [self addSliderTo:v y:48 title:@"Date Vertical (Y)" min:-10 max:420 val:([d objectForKey:@"dateY"] ? [d floatForKey:@"dateY"] : 48) sel:@selector(dYChanged:)];
+    [self addSliderTo:v y:48 title:@"Date Vertical (Y)" min:-10 max:650 val:([d objectForKey:@"dateY"] ? [d floatForKey:@"dateY"] : 48) sel:@selector(dYChanged:)];
     [self addSliderTo:v y:96 title:@"Date Horizontal (X)" min:-140 max:140 val:([d objectForKey:@"dateX"] ? [d floatForKey:@"dateX"] : 0) sel:@selector(dXChanged:)];
     return v;
 }
